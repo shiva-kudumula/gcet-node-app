@@ -3,9 +3,11 @@ import mongoose from "mongoose";
 import cors from "cors";
 import dotenv from "dotenv";
 
-import productRoutes from "../routes/productRoutes.js";
-import userRoutes from "../routes/userRoutes.js";
-import orderRoutes from "../routes/orderRoutes.js";
+import productRoutes from "./routes/productRoutes.js";
+import userRoutes from "./routes/userRoutes.js";
+import orderRoutes from "./routes/orderRoutes.js";
+
+
 
 dotenv.config();
 
